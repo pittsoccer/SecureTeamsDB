@@ -1,0 +1,69 @@
+CREATE DATABASE termproj;
+
+USE termproj;
+
+CREATE TABLE assignments
+(
+    id int primary key auto_increment,
+    student varchar(255),
+    email varchar(255),
+    topic varchar(255)
+);
+
+
+INSERT INTO assignments (student, email, topic) VALUES (
+'Brewer, Whit','wbrewer3','OpenAPI');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Nguyen, Tuyet','tnguyen27','OpenAPI');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Nunley, Alex','anunley','Kubernetes');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Pittman, Bryce','bpittman2','Swift');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Weatherford, John','jweatherford2','Kotlin');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Archer, Isabella','iarcher','OpenAPI');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Batta, Arun','abatta','GitHub Actions');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Beasley, Erika','ebeasley1','Swift');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Bradley, Josh','jbradley6','Swift');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Calvert, Jace','jcalvert6','FastAPI');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Cantrell, Cohen','ccantrell2','GitHub Actions');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Durham, Brandon','bdurham2','AI/ML');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Ehlendt, Corbin','cehlendt','OpenAPI');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Goodwin, Dylan','dgoodwin3','Kubernetes');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Hamlin, Van','vhamlin','Kubernetes');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Hasan, Saimon','shasan1','Swift');
+INSERT INTO assignments (student, email, topic) VALUES (
+'McElvey, Andrew','hmcelvey','AI/ML');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Mullins, Ethan','emullins4','FastAPI');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Nasser, Zack','znasser','GitHub Actions');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Ngulungu, Syviwha','sngulungu','FastAPI');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Patel, Preya','ppatel68','GitHub Actions');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Ramsey, Snoe','mramsey4','Kotlin');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Sager, Evan','esager','Kotlin');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Schmidt, Gunnar','gschmidt1','FastAPI');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Sharpston, Olivia','osharpston','Kotlin');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Trousdale, Kaden','ktrousdale4','AI/ML');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Vandervort, Junior','hvandervort1','AI/ML');
+INSERT INTO assignments (student, email, topic) VALUES (
+'Wise, Matthew','wwise2','Kubernetes');
